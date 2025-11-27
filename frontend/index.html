@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OCR Camera App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">📷 OCR TEXT SCANNER</h1>
+
+    <div class="video-container">
+        <video id="camera" autoplay playsinline></video>
+    </div>
+
+    <div class="btn-container">
+        <button id="autoScanBtn">🔍 Auto Scan</button>
+        <button id="photoBtn">📸 Photo</button>
+    </div>
+
+    <div id="output" class="output-box">Scanned text will appear here...</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@4/dist/tesseract.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

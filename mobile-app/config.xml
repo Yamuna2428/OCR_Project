@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.ocr.cameraapp" version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0">
+
+    <name>OCR Camera App</name>
+
+    <description>
+        Mobile OCR Scanner App
+    </description>
+
+    <author email="you@email.com">
+        OCR Developer
+    </author>
+
+    <!-- Entry point -->
+    <content src="index.html" />
+
+    <!-- Allow all network connections (important for backend) -->
+    <access origin="*" />
+    <allow-navigation href="*" />
+
+    <!-- Permissions & features -->
+    <platform name="android">
+
+        <!-- CAMERA PERMISSION -->
+        <edit-config file="AndroidManifest.xml" mode="merge"
+            target="/manifest/uses-permission[@android:name='android.permission.CAMERA']" />
+        <edit-config file="AndroidManifest.xml" mode="merge"
+            target="/manifest/uses-feature">
+            <uses-feature android:name="android.hardware.camera" android:required="false" />
+        </edit-config>
+
+        <!-- INTERNET PERMISSION (for backend API) -->
+        <edit-config file="AndroidManifest.xml" mode="merge"
+            target="/manifest/uses-permission[@android:name='android.permission.INTERNET']" />
+
+    </platform>
+
+</widget>
